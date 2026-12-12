@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Tatame Forte">
+  <rect x="0" y="0" width="1000" height="1000" rx="90" fill="#111111"/>
+  <g fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Triangulo de fora -->
+    <path d="M220 565 L445 385"/>
+    <path d="M500 325 L730 525"/>
+    <path d="M325 562 L785 562"/>
+    <!-- Triangulo de dentro, deslocado -->
+    <path d="M325 562 L475 435"/>
+    <path d="M420 525 L730 525"/>
+    <path d="M445 385 L605 505"/>
+  </g>
+</svg>

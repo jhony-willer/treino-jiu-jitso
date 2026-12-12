@@ -10,29 +10,29 @@
   -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Treino Força - Jiu-Jitsu</title>
+  <title>Tatame Forte</title>
   <!-- A linha abaixo liga este arquivo ao arquivo de estilo -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Cabeçalho: só o título -->
+  <!-- Cabeçalho: nome do app -->
   <header>
-    <h1>JHONY - WILLER</h1>
-    <p>Segunda e quinta, 16h - 55 a 60 min</p>
+    <h1>TATAME FORTE <img class="logo" src="logo.svg" alt="Logo Tatame Forte"></h1>
+    <p>Força para jiu-jitsu - Segunda, quarta e sexta, 16h - 55 a 70 min</p>
   </header>
 
   <main>
     <!-- Botões para trocar o dia. O JavaScript escuta o clique neles. -->
     <div class="dias">
       <button id="btn-segunda" class="dia ativo">Segunda</button>
-      <button id="btn-quinta" class="dia">Quinta</button>
+      <button id="btn-quarta" class="dia">Quarta</button>
+      <button id="btn-sexta" class="dia">Sexta</button>
     </div>
 
-    <p class="dica">Toque em cada série que você fizer. Ajuste a carga e toque em Salvar no fim.</p>
+    <p class="dica">Toque em cada série que você fizer. Ajuste a carga e toque em Salvar no fim. Se doer ombro ou lombar, pare o exercício.</p>
 
     <!-- A lista de exercícios nasce vazia aqui.
-         O app.js preenche ela sozinho, usando os dados do treino.
-         Por isso você não vê os exercícios escritos aqui. -->
+         O app.js preenche ela sozinho, usando os dados do treino. -->
     <section id="lista-treino"></section>
 
     <div class="acoes">
@@ -48,11 +48,6 @@
     </section>
   </main>
 
-  <!--
-    Esta linha liga a página ao arquivo de lógica.
-    Ela fica no fim do body de propósito: primeiro o navegador
-    monta a tela, depois carrega o JavaScript.
-  -->
   <script src="app.js"></script>
 </body>
 </html>
