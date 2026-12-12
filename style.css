@@ -1,0 +1,62 @@
+/* ============================================================
+   ARQUIVO 2 de 3: style.css
+   Pense nele como a ROUPA da pagina.
+   Aqui so mudamos cor, tamanho e espacamento.
+   Se voce apagar tudo aqui, a pagina continua funcionando,
+   so fica feia. Pode testar sem medo.
+   ============================================================ */
+
+/* * = "todos os elementos". box-sizing faz o tamanho contar a borda junto. */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif; /* fonte simples */
+  margin: 0;
+  background: #111827; /* fundo escuro */
+  color: #f9fafb; /* texto quase branco */
+}
+
+header { background: #2563eb; padding: 20px; text-align: center; }
+header h1 { margin: 0 0 6px; font-size: 24px; }
+header p { margin: 0; }
+
+main { max-width: 720px; margin: 0 auto; padding: 16px; }
+
+.dias { display: flex; gap: 10px; margin: 10px 0; }
+.dia {
+  flex: 1; padding: 12px; font-size: 16px;
+  background: #1f2937; color: #fff;
+  border: 1px solid #374151; border-radius: 10px; cursor: pointer;
+}
+.dia.ativo { background: #059669; font-weight: bold; } /* dia selecionado fica verde */
+
+.dica { color: #9ca3af; font-size: 14px; }
+
+.exercicio {
+  background: #1f2937; border: 1px solid #374151;
+  border-radius: 12px; padding: 14px; margin: 12px 0;
+}
+.exercicio h3 { margin: 0 0 4px; }
+
+.serie {
+  padding: 10px 14px; margin: 4px;
+  background: #111827; color: #fff;
+  border: 1px solid #4b5563; border-radius: 8px; cursor: pointer;
+}
+.serie.feita { background: #059669; text-decoration: line-through; } /* serie feita fica verde e riscada */
+
+label { display: block; margin-top: 8px; font-size: 14px; }
+input {
+  width: 100%; padding: 10px; margin-top: 4px;
+  border-radius: 8px; border: 1px solid #4b5563;
+  background: #111827; color: #fff; font-size: 16px;
+}
+
+.acoes { display: flex; gap: 10px; margin: 18px 0; }
+button {
+  padding: 12px 16px; border: none; border-radius: 10px;
+  background: #059669; color: #fff; font-size: 16px; cursor: pointer;
+}
+button.secundario { background: #374151; }
+#mensagem { color: #6ee7b7; }
+#historico p { background: #1f2937; padding: 10px; border-radius: 8px; }

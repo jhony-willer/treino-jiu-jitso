@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!--
+    ARQUIVO 1 de 3: index.html
+    Pense nele como o ESQUELETO da página.
+    Aqui só dizemos O QUE aparece na tela, não como fica bonito
+    (isso é o style.css) nem o que acontece quando você clica
+    (isso é o app.js).
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treino Força - Jiu-Jitsu</title>
+  <!-- A linha abaixo liga este arquivo ao arquivo de estilo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho: só o título -->
+  <header>
+    <h1>JHONY - WILLER</h1>
+    <p>Segunda e quinta, 16h - 55 a 60 min</p>
+  </header>
+
+  <main>
+    <!-- Botões para trocar o dia. O JavaScript escuta o clique neles. -->
+    <div class="dias">
+      <button id="btn-segunda" class="dia ativo">Segunda</button>
+      <button id="btn-quinta" class="dia">Quinta</button>
+    </div>
+
+    <p class="dica">Toque em cada série que você fizer. Ajuste a carga e toque em Salvar no fim.</p>
+
+    <!-- A lista de exercícios nasce vazia aqui.
+         O app.js preenche ela sozinho, usando os dados do treino.
+         Por isso você não vê os exercícios escritos aqui. -->
+    <section id="lista-treino"></section>
+
+    <div class="acoes">
+      <button id="btn-salvar">Salvar treino de hoje</button>
+      <button id="btn-limpar" class="secundario">Limpar marcações</button>
+    </div>
+
+    <p id="mensagem"></p>
+
+    <section>
+      <h2>Historico</h2>
+      <div id="historico"></div>
+    </section>
+  </main>
+
+  <!--
+    Esta linha liga a página ao arquivo de lógica.
+    Ela fica no fim do body de propósito: primeiro o navegador
+    monta a tela, depois carrega o JavaScript.
+  -->
+  <script src="app.js"></script>
+</body>
+</html>
